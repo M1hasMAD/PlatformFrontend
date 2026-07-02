@@ -1,0 +1,16 @@
+.staticDatePicker:global.MuiPickersLayout-toolbar {
+    display: none;
+}
+
+.staticDatePicker:global.MuiPickersToolbar-content {
+    display: none;
+}
+
+.tabs button {
+    width: 50%;
+} 
+
+.text {
+    padding-left: 24px;
+    padding-top: 16px;
+}

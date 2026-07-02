@@ -1,0 +1,49 @@
+.image {
+    width: 100%;
+    height: auto;
+}
+
+.paper {
+    margin-top: 16px;
+    padding: 16px 16px 20px 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+}
+
+.title .text {
+    margin-left: 8px;
+    width: 100%;
+}
+
+.timeBlock {
+    margin-top: 10px;
+    border-radius: 8px;
+    padding-left: 7px;
+}
+
+.liveStream {
+    margin: 26px 0 ;
+}
+
+.preview {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+    background: var(--background-tertiary);
+    border: 1px solid var(--background-tertiary);
+    border-radius: 12px;
+}
+
+.preview .heading {
+    margin-top: 20px;
+    margin-bottom: 8px;
+}

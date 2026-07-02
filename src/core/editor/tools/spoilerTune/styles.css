@@ -1,0 +1,23 @@
+.cdx-spoiler-tune-wrapper {
+    padding: 6px 0;
+    display: flex;
+    align-items: center;
+}
+
+.cdx-spoiler-tune-checkbox {
+    cursor: pointer;
+    margin-right: 7px;
+    width: 15px;
+    height: 15px;
+}
+
+.cdx-spoiler-tune-label {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.ce-block-content-spoiler {
+    filter: blur(1px);
+}

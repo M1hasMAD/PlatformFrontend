@@ -1,0 +1,30 @@
+.blockImage {
+    margin: 20px 0;
+}
+
+.horizontalImage {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+}
+
+.verticalImage {
+    background-color: var(--border-primary);
+    border-radius: 16px;
+    width: 100%;
+    position: relative;
+    padding-bottom: 100%;
+}
+
+.verticalImage img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    .blockImage {
+        margin: 10px 0;
+    }
+}

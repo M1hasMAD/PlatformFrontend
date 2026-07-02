@@ -1,0 +1,49 @@
+.logoutBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: var(--background-secondary);
+    color: var(--text-primary);
+    transition: background 0.2s ease;
+    padding: 0;
+}
+
+.logoutBtn > * {
+    transition: transform 0.2s ease;
+}
+
+.logoutBtn.isActive {
+    color: var(--white);
+    background: var(--text-accent);
+}
+
+.logoutBtn.isActive:hover {
+    background: var(--text-accent-hover);
+}
+
+
+.logoutBtn.isActive > * {
+    transform: translateX(7px);
+    transition: transform 0.2s ease;
+}
+
+.logoutBtn:hover {
+    background: var(--background-secondary-hover);
+    transition: background 0.2s ease;
+}
+
+.medium {
+    width: 40px;
+    height: 40px;
+}
+
+.small {
+    width: 32px;
+    height: 32px;
+}
+
+.extraSmall {
+    width: 24px;
+    height: 24px;
+}

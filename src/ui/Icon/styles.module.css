@@ -1,0 +1,19 @@
+.large {
+    width: 32px;
+    height: 32px;
+}
+
+.normal {
+    width: 22px;
+    height: 22px;
+}
+
+.small {
+    width: 18px;
+    height: 18px;
+}
+
+.extraSmall {
+    width: 15px;
+    height: 15px;
+}

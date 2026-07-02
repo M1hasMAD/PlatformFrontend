@@ -1,0 +1,19 @@
+version: '3'
+
+services:
+  geeks-frontend-tests:
+    build:
+      context: ../../
+      dockerfile: docker/geeks/Dockerfile
+      target: tests
+    image: geeks-frontend:tests
+    
+  geeks-frontend:
+    build:
+      context: ../../
+      dockerfile: docker/geeks/Dockerfile
+      target: runner
+    image: geeks-frontend:latest
+    restart: always
+    ports:
+      - '80:3000'

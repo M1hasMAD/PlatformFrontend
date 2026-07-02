@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: geeks-frontend
+  labels:
+    app: geeks-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: geeks-frontend
+  strategy:
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  minReadySeconds: 5
+  template:
+    metadata:
+      labels:
+        app: geeks-frontend
+    spec:
+      containers:
+      - name: platform-frontend
+        securityContext:
+            allowPrivilegeEscalation: false
+        resources:
+          requests:
+            memory: "100Mi"
+            cpu: "100m"
+        image: ghcr.io/geeks-technology/geeks-platform-frontend:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 3000
+        volumeMounts:
+        - mountPath: /app/.env.local
+          name: geeks-frontend-env-config-map
+          readOnly: true
+          subPath: .env.local
+      volumes:
+      - configMap:
+          defaultMode: 420
+          items:
+          - key: .env
+            path: .env.local
+          name: geeks-frontend-env
+        name: geeks-frontend-env-config-map
+      imagePullSecrets:
+      - name: ghcr-secret

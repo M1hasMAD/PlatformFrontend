@@ -1,0 +1,81 @@
+.courseCard {
+    display: flex;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.courseCardDescription {
+    margin-top: 10px;
+}
+
+.courseCardChip {
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 24px;
+    margin-bottom: 12px;
+    background: var(--background-orange);
+}
+
+.courseCardContent {
+    box-sizing: border-box;
+    width: 50%;
+    padding: 32px 0 32px 32px;
+}
+
+.courseCardImageWrap {
+    width: 50%;
+    background-position: bottom center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.courseCardActionWrap {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 23px 0;
+}
+
+.courseCardActionIcon {
+    margin-right: 8px;
+    color: var(--text-accent);
+}
+
+.courseCardTitle {
+    margin-bottom: 10px;
+}
+
+.courseCardMobile {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.courseCardContentMobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    min-height: 60px;
+}
+
+.courseCardMobile img {
+    height: 100%;
+    max-height: 80px;
+    max-width: 120px;
+}
+
+.courseCardActionWrapMobile {
+    background: var(--background-secondary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    border-radius: 0 0 12px 12px;
+}
+
+.courseCardActionWrapMobile svg {
+    width: 20px;
+    height: 20px;
+}

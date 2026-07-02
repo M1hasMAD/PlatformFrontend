@@ -1,0 +1,13 @@
+{
+    "LESSSON_UPDATE_SUCCESS_TITLE": "Success!",
+    "LESSSON_UPDATE_SUCCESS_DESCRIPTION": "Data was successfully saved",
+    "LESSSON_UPDATE_ERROR_TITLE": "Error!",
+    "LESSSON_UPDATE_ERROR_DESCRIPTION": "Oops something went wrong",
+    "LESSON_OVERVIEW_TAB_TITLE": "Overview",
+    "LESSON_HOMEWORK_TAB_TITLE": "Homework",
+    "LESSON_MATERIALS_TAB_TITLE": "Materials",
+    "LESSON_MATERIALS_TAB_TITLE_MOBILE": "Materials",
+    "LESSON_NEXT_BTN_TITLE": "Next lesson",
+    "LESSON_PUBLISH_BTN_TITLE": "Publish",
+    "LESSON_UNPUBLISH_BTN_TITLE": "Unpublish"
+}

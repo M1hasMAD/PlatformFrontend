@@ -1,0 +1,11 @@
+{
+    "COURSE_NO_ACCESS_TITLE": "No Access for Course",
+    "COURSE_NO_ACCESS_DESCRIPTION": "You don't have any access for this course. Please contact your admin to get access or purchase it through official website",
+    "COURSES_PAGE_TITLE": "It's Courses Place!",
+    "COURSES_PAGE_DESCRIPTION": "All your purchased and free courses will be stored on this page",
+    "COURSE_CONTINUE_TEXT": "Сontinue learning",
+    "COURSE_ENROLL_TEXT": "Enroll",
+    "COURSE_FREE_TEXT": "Free course",
+    "ENROLLMENT_ERROR_TITLE": "Something went wrong",
+    "ENROLLMENT_ERROR_DESCRIPTION": "Failed to get enrolled in the course"
+}

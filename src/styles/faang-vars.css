@@ -1,0 +1,56 @@
+:root {
+    --white: #FFFFFF;
+    --gray-text: #18181B;
+
+    --text-primary: #18181B;
+    --text-secondary: #60606C;
+    --text-tertiary: #93939F;
+    --text-accent: #539DB8;
+    --text-accent-hover: #FF9D32;
+    --text-success: #2E7D32;
+    --text-error: #BD2828;
+    --text-warning: #7E3901;
+    --text-inline-code: #b44437;
+    --text-orange: #FF9D32;
+
+    --border-primary: #ECECEE;
+    --border-accent: #539DB8;
+
+    --background-primary: #FAFAFA;
+    --background-secondary: #EFEFEF;
+    --background-secondary-hover: #FF9D32;
+    --background-tertiary: #FFFFFF;
+    --background-selected: #EFEFEF;
+    --background-disabled: #EFEFF1;
+    --background-critical: #D74242;
+    --background-critical-hover: #D22D2D;
+    --background-inline-code: #f7eae8;
+    --background-yellow: #BAD8E3;
+    --background-orange: #FDF0E6;
+
+    --background-notification-success: #E1F4E2;
+    --background-notification-error: #F8DDDD;
+    --background-notification-warning: #FFE8D7;
+
+    --lesson-unpublished: #FF9D32;
+}
+
+[data-theme='dark'] {
+    --text-primary: #F8F7F7;
+    --text-secondary: #9999a1;
+    --text-inline-code: #d15041;
+    --text-orange: #d56203;
+    
+    --background-primary: #18171a;
+    --background-secondary: #343535;
+    --background-secondary-hover: #FF9D32;
+    --background-tertiary: #26242b;
+    --background-selected: #000000;
+    --background-orange: #383533;
+
+    --background-inline-code: #2a2423; 
+
+    --border-primary: #373746;
+
+    --lesson-unpublished: #FF9D32;
+}

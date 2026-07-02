@@ -1,0 +1,26 @@
+.logo {
+    display: flex;
+    width: fit-content;
+}
+
+.logoIcon {
+    color: var(--text-primary);
+}
+
+.logoFaang {
+    width: 134px;
+    height: 37px;
+}
+
+.logoGeeks {
+    width: 210px;
+    height: 33px;
+}
+
+@media (max-width: 768px) {
+    .logoFaang {
+        width: 95px;
+        height: 28px;
+    }
+    
+}

@@ -1,0 +1,5 @@
+.removeStarted {
+    background: var(--lesson-unpublished);
+    color: var(--text-primary);
+    transition: background 0.2s ease;
+}

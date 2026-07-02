@@ -1,0 +1,7 @@
+.spoiler {
+    cursor: pointer;
+}
+
+.invisible {
+    filter: blur(3px);
+}

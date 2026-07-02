@@ -1,0 +1,22 @@
+.teaserWrap {
+    padding: 48px 0 16px 0;
+}
+
+.coursesWrap {
+    padding-bottom: 64px;
+}
+
+.coursesWrap > * {
+    margin-bottom: 24px;
+    display: block;
+}
+
+.coursesWrap > *:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .teaserWrap {
+        display: none;
+    }
+}

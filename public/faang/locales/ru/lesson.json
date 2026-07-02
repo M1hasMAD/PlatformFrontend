@@ -1,0 +1,14 @@
+{
+    "LESSSON_UPDATE_SUCCESS_TITLE": "Успех!",
+    "LESSSON_UPDATE_SUCCESS_DESCRIPTION": "Данные курса успешно сохранены",
+    "LESSSON_UPDATE_ERROR_TITLE": "Ошибка!",
+    "LESSSON_UPDATE_ERROR_DESCRIPTION": "Упс, что-то пошло не так",
+    "LESSON_OVERVIEW_TAB_TITLE": "Обзор",
+    "LESSON_HOMEWORK_TAB_TITLE": "Домашнее задание",
+    "LESSON_MATERIALS_TAB_TITLE": "Дополнительные материалы",
+    "LESSON_MATERIALS_TAB_TITLE_MOBILE": "Доп. материалы",
+    "LESSON_HOMEWORK_TAB_TITLE_MOBILE": "Дом. задание",
+    "LESSON_NEXT_BTN_TITLE": "Следующий урок",
+    "LESSON_PUBLISH_BTN_TITLE": "Опубликовать",
+    "LESSON_UNPUBLISH_BTN_TITLE": "Снять с публикации"
+}

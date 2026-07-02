@@ -1,0 +1,9 @@
+.socialsLayout {
+    display: flex;
+    margin-right: -16px;
+}
+
+.socialsLayout > * {
+    display: flex;
+    margin-right: 16px;
+}

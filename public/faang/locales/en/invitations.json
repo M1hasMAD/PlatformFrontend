@@ -1,0 +1,17 @@
+{
+    "INVITATIONS_TITLE_TEXT": "Welcome to Faang School invite generator!",
+    "INVITATIONS_TEXT": "Fill the fourm out to generte invite link.",
+    "BUTTON_TEXT": "Generate",
+    "COPY_BUTTON_TEXT": "Copy",
+    "GENERATED_LINK_TEXT": "Nice! Here is your invite:",
+    "INPUT_EMAIL_TEXT": "Enter Email",
+    "INPUT_FIRST_NAME_TEXT": "Enter Name",
+    "INPUT_LAST_NAME_TEXT": "Enter Last Name",
+    "SELECT_COURSE_TEXT": "Select course",
+    "SELECT_ROLE_TEXT": "Select role",
+    "SELECT_TARIFF_TEXT": "Select rate",
+    "SELECT_STREAM_ID_TEXT": "Select stream",
+    "SEND_BY_EMAIL_TEXT": "Send by Email",
+    "IS_ADMIN_TEXT": "Grant curator role",
+    "ERROR_LINK_TEXT": "Sorry, the link was not generated. Please copy the error text and send it to the technical support channel."
+}

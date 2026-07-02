@@ -1,0 +1,17 @@
+{
+    "INVITATIONS_TITLE_TEXT": "На этой странице можно сгенерировать инвайт-ссылку для выдачи доступа к платформе и Discord-серверу новым участникам курса",
+    "INVITATIONS_TEXT": "Заполните форму, чтобы сгенерировать инвайт-ссылку",
+    "BUTTON_TEXT": "Сгенерировать ссылку",
+    "COPY_BUTTON_TEXT": "Копировать",
+    "GENERATED_LINK_TEXT": "Отлично! Инвайт-ссылка:",
+    "INPUT_EMAIL_TEXT": "Введите email",
+    "INPUT_FIRST_NAME_TEXT": "Введите имя",
+    "INPUT_LAST_NAME_TEXT": "Введите фамилию",
+    "SELECT_COURSE_TEXT": "Выберите курс",
+    "SELECT_ROLE_TEXT": "Выберите роль",
+    "SELECT_TARIFF_TEXT": "Выберите тариф",
+    "SELECT_STREAM_ID_TEXT": "Выберите поток",
+    "SEND_BY_EMAIL_TEXT": "Отправить по email",
+    "IS_ADMIN_TEXT": "Выдать роль куратора",
+    "ERROR_LINK_TEXT": "К сожалению, ссылка не была сгенерирована. Пожалуйста, скопируйте текст ошибки и отправьте команде разработки"
+}

@@ -1,0 +1,65 @@
+.lessonLayout {
+    padding: 50px 0 60px 0;
+}
+
+.tabsWrap {
+    height: 48px;
+    border-bottom: var(--border-primary) solid 1px;
+    transition: border-color 0.2s ease;
+}
+
+.tabsWrap>* {
+    margin-bottom: -1px;
+}
+
+.contentWrap {
+    padding-right: 40px;
+}
+
+.navigationTitleWrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    gap: 10px;
+}
+
+.navigationTitleWrap:hover {
+    color: var(--border-accent);
+}
+
+.controlsWrap {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 40px;
+}
+
+.tabsMenuStickyPaper {
+    position: sticky;
+    top: -1px;
+    background: var(--background-primary);
+    z-index: 2;
+    user-select: none;
+}
+
+.customGridGap {
+    grid-gap: 24px 0;
+}
+
+@media (max-width: 768px) {
+    .contentWrap {
+        padding: 10px 0px;
+    }
+
+    .tabsWrap {
+        position: sticky;
+        top: -1px;
+        z-index: 1;
+        background: var(--background-primary);
+    }
+
+    .lessonLayout {
+        padding-top: 10px;
+        grid-gap: 10px;
+    }
+}

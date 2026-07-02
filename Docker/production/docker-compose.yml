@@ -1,0 +1,19 @@
+version: '3'
+
+services:
+  faang-frontend-production-tests:
+    build:
+      context: ../../
+      dockerfile: docker/development/Dockerfile
+      target: tests
+    image: faang-frontend-development:tests
+    
+  faang-frontend-production:
+    build:
+      context: ../../
+      dockerfile: docker/development/Dockerfile
+      target: runner
+    image: faang-frontend-development:latest
+    restart: always
+    ports:
+      - '80:3000'

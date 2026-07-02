@@ -1,0 +1,123 @@
+@import '@/core/editor/tools/anchorTune/styles.css';
+@import '@/core/editor/tools/spoilerTune/styles.css';
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    margin: 0;
+    /* padding: 0; */
+    transition: background 0.2s ease;
+    background: var(--background-primary);
+    -webkit-font-smoothing: antialiased;
+    min-height: -webkit-fill-available;
+    padding: 0 calc(20px - (100vw - 100%)) 0 0;
+}
+
+html {
+    height: -webkit-fill-available;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+button:disabled {
+    cursor: default;
+}
+
+/* editor styles */
+/* @todo: move to sepparate file */
+
+.ce-toolbar__settings-btn,
+.ce-toolbar__plus {
+    color: var(--text-secondary);
+}
+
+.ce-toolbar__settings-btn:hover,
+.ce-toolbar__plus:hover {
+    background: var(--background-secondary);
+}
+
+.ce-popover,
+.ce-conversion-toolbar,
+.ce-inline-toolbar {
+    background: var(--background-tertiary);
+    border-color: var(--border-primary);
+}
+
+.ce-popover__item-icon,
+.ce-conversion-tool__icon {
+    background: var(--background-primary);
+}
+
+.cdx-attaches {
+    background: var(--background-tertiary) !important;
+    border-color: var(--border-primary) !important;
+    border-radius: 12px !important;
+}
+
+.cdx-attaches__file-icon-background {
+    background: var(--border-accent) !important;
+}
+
+.cdx-attaches__file-icon-label {
+    background: var(--border-accent) !important;
+}
+
+.cdx-search-field,
+.cdx-search-field__input {
+    background: var(--background-secondary);
+}
+
+.ce-block code {
+    border-radius: 2px;
+    background: var(--background-inline-code);
+    color: var(--text-inline-code);
+    padding: 2px 4px;
+}
+
+.ce-inline-tool-targetlink--button {
+    background: var(--text-accent) !important;
+}
+
+.ce-block--selected .ce-block__content {
+    background: var(--background-secondary);
+
+}
+
+.ce-block__content {
+    max-width: 100%;
+}
+
+.ce-toolbar__content {
+    max-width: none;
+}
+
+.ce-popover__item:hover:not(.ce-popover__item--no-visible-hover) {
+    background: var(--background-secondary);
+}
+
+.ce-popover__item--active {
+    color: var(--text-accent);
+}
+
+/* editor styles */
+
+/* @todo: move to sepparate file */
+.MuiTimeClock-root .MuiClockNumber-root {
+    color: var(--text-primary);
+}
+
+.draggable {
+    will-change: transform
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 0;
+    }
+}

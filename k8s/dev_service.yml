@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: faang-frontend-service
+spec:
+  type: ClusterIP
+  selector:
+    app: faang-frontend-development
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 3000

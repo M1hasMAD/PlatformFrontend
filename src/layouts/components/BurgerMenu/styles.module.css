@@ -1,0 +1,66 @@
+.header {
+    padding: 16px 24px;
+    width: auto;
+}
+
+.headerLogoWrap {
+    display: flex;
+    align-items: center;
+}
+
+.headerLogoWrap>* {
+    margin-right: 5px;
+}
+
+.headerUserWrap {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.headerUserWrap>* {
+    margin-left: 10px;
+}
+
+.bars {
+    margin: auto;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+    background-color: var(--background-primary);
+    transition: all .5s ease-in-out;
+}
+
+.close {
+    cursor: pointer;
+    margin: auto;
+    width: 32px;
+    height: 32px;
+    margin-left: 10px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    padding: 0 0;
+}
+
+.contentBox {
+    flex-grow: 1;
+    max-height: calc(100svh - 64px);
+    overflow: auto;
+}
+
+.closedModal {
+    display: none;
+}

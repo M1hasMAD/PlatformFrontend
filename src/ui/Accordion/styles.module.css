@@ -1,0 +1,29 @@
+.accordionSummary {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 16px;
+    cursor: pointer;
+    border-top: var(--border-primary) 1px solid;
+}
+
+.accordionSummaryContent {
+    padding: 20px 16px;
+}
+
+.accordionArrow{
+    min-width: 24px;
+    color: var(--text-secondary);
+    transform: rotate(0deg);
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.accordionArrow.expanded{
+    transform: rotate(180deg);
+    transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.accordionContent{
+    transition: height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

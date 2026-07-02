@@ -1,0 +1,17 @@
+.statusHandler {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1px solid var(--border-primary);
+    background: var(--background-primary);
+}
+
+.statusHandler.inProgress {
+    background:
+      linear-gradient(180deg, transparent 50%, var(--border-accent) 50%),
+      linear-gradient(-90deg, var(--border-accent) 50%, var(--background-primary) 50%);
+}
+
+.statusHandler.done {
+    background: var(--border-accent);
+}

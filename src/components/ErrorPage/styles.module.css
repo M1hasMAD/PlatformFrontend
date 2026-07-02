@@ -1,0 +1,18 @@
+.wrap {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 316px;
+    margin: 0 auto;
+}
+
+.title {
+    margin-top: 24px;
+}
+
+.description {
+    margin-top: 8px;
+    text-align: center;
+}

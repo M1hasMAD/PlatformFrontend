@@ -1,0 +1,10 @@
+.select {
+    outline: none;
+    background: var(--background-secondary);
+    color: var(--text-primary);
+    padding: 4px 8px;
+    width: fit-content;
+    border-radius: 50px;
+    cursor: pointer;
+    border: none;
+}

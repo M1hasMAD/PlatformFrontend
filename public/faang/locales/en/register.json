@@ -1,0 +1,9 @@
+{
+    "AUTH_TITLE_TEXT": "Welcome to Faang School!",
+    "AUTH_SUBTITLE_TEXT_FIRST": "At FAANG School, we offer students to upgrade their knowledge and skills together with specialists from large IT companies.",
+    "AUTH_SUBTITLE_TEXT_SECOND": "Go to Discord to start learning.",
+    "DISCORD_BUTTON_TEXT": "Registrate with Discord",
+    "MODAL_MESSAGE_TEXT": "Click the button to get the necessary permissions. The button will open a registration window on the platform via Discord, as well as a new tab with access to the Discord community.",
+    "MODAL_DISCORD_BTN_TEXT": "Get permissions",
+    "MODAL_CLOSE_BTN_TEXT": "Close"
+}

@@ -1,0 +1,7 @@
+.storyWrap {
+    background: var(--background-primary);
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    gap: 25px;
+}

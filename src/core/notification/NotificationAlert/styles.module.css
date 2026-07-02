@@ -1,0 +1,26 @@
+.notificationAlert {
+    width: 320px;
+    display: flex;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--white);
+}
+
+.notificationAlert.success {
+    background-color: var(--background-notification-success);
+    color: var(--text-success);
+}
+
+.notificationAlert.warning {
+    background-color: var(--background-notification-warning);
+    color: var(--text-warning);
+}
+
+.notificationAlert.error {
+    background-color: var(--background-notification-error);
+    color: var(--text-error);
+}
+
+.alertInfo {
+    margin-left: 10px;
+}

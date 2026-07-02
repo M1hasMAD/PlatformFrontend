@@ -1,0 +1,52 @@
+.container {
+    position: relative;
+}
+
+.courseNavigationLessonItem {
+    display: flex;
+    padding: 16px;
+    border-top: solid 1px var(--border-primary);
+}
+
+.courseNavigationLessonItem.active {
+    color: var(--text-accent);
+    background: var(--background-selected);
+}
+
+.courseNavigationLessonItem.withControls {
+    padding-right: 56px;
+}
+
+.courseNavigationLessonItem.isUnpublished  {
+    border-left: solid 3px var(--lesson-unpublished);
+}
+
+.contentWrap {
+    width: 100%;
+}
+
+.thumbnailWrap {
+    width: 48px;
+    height: 48px;
+    margin-right: 12px;
+}
+
+.controlsWrap {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 56px;
+}
+
+.onClicable {
+    cursor: pointer;
+}
+
+.onClicable:hover {
+    color: var(--text-accent);
+    background: var(--background-selected);
+}

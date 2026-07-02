@@ -1,0 +1,7 @@
+apiVersion: v1
+metadata:
+  name: geeks-frontend-env
+data:
+  .env: |-
+    NEXT_PUBLIC_BRAND_ALIAS=geeks
+kind: ConfigMap

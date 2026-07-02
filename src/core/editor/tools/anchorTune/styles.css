@@ -1,0 +1,10 @@
+.cdx-anchor-tune-wrapper {}
+
+.cdx-anchor-tune-input {
+    width: 100%;
+    box-sizing: border-box;
+    outline: none;
+    border: 1px solid var(--border-primary);
+    border-radius: 6px;
+    padding: 5px 7px;
+}

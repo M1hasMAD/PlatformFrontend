@@ -1,0 +1,35 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: faang-frontend
+  labels:
+    app: faang-frontend
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: faang-frontend
+  strategy:
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  minReadySeconds: 5
+  template:
+    metadata:
+      labels:
+        app: faang-frontend
+    spec:
+      containers:
+      - name: platform-frontend
+        securityContext:
+            allowPrivilegeEscalation: false
+        resources:
+          requests:
+            memory: "100Mi"
+            cpu: "100m"
+        image: ghcr.io/geeks-technology/platform-frontend:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 3000
+      imagePullSecrets:
+      - name: ghcr-secret

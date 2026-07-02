@@ -1,0 +1,23 @@
+.tab:global.MuiTab-root {
+    color: var(--text-primary);
+}
+
+.tab:global.MuiTab-root.Mui-selected {
+    color: var(--border-accent);
+}
+
+.tab:global.MuiTab-root {
+    text-transform: none;
+}
+
+.indicator:global.MuiTabs-indicator {
+    background-color: var(--border-accent);
+}
+
+@media (max-width: 768px) {
+    .tab:global.MuiTab-root {
+        padding: 0px 4px;
+        font-size: 0.65rem;
+        min-width: 70px;
+    }
+}

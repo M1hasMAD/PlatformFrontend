@@ -1,0 +1,17 @@
+.footer {
+    padding: 32px 0;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+        padding: 24px 0;
+        grid-gap: 0px;
+    }
+
+    .footer>* {
+        margin-top: 24px;
+    }
+}

@@ -1,0 +1,8 @@
+{    
+    "COURSE_NO_ACCESS_TITLE": "No Access for Course",
+    "COURSE_NO_ACCESS_DESCRIPTION": "You don't have any access for this course. Please contact your admin to get access or purchase it through official website",
+    "NOT_FOUND_TITLE": "Page Not Found",
+    "NOT_FOUND_DESCRIPTION": "The page you are looking for does not exist",
+    "ERROR_500_TITLE": "Internal Server Error",
+    "ERROR_500_DESCRIPTION": "Something went wrong on our side. Please try again later"
+}
